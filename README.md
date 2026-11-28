@@ -2,7 +2,7 @@
 NAMA        : IRMAN MAULANA
 NPM         : 2410010464
 KELAS       : 5B NONREG BJM
-MATA KULIAH : Pemrograman Berorientasi Objek 2 (PBO2
+MATA KULIAH : Pemrograman Berorientasi Objek 2 (PBO2)
 
 UTS PBO2 
 SISTEM INFORMASI PELAYANAN ADMINISTRASI DESA
