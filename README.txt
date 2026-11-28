@@ -27,3 +27,17 @@ PENTING
 - Jika database tidak tersambung, periksa MySQL, nama database, username, dan password.
 - Password admin pada versi tugas ini masih berupa teks biasa untuk memudahkan demonstrasi pembelajaran; jangan gunakan cara ini untuk sistem produksi.
 - Aplikasi desktop Java Swing ini mengadaptasi fungsi pelayanan administrasi dari jurnal yang diberikan dan disesuaikan dengan materi koneksi MySQL, Statement, ResultSet, PreparedStatement, ConfigDB, dan dbcrud.
+
+PENGATURAN WAJIB NETBEANS
+
+Sebelum menjalankan aplikasi, pengguna wajib mengatur Main Class:
+
+1. Klik kanan pada Project.
+2. Pilih Properties.
+3. Pilih Run.
+4. Pada bagian Main Class, masukkan:
+
+id.desa.app.Main
+
+5. Klik Apply, lalu OK.
+6. Jalankan aplikasi dengan menekan F6.
